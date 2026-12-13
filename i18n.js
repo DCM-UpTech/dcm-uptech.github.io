@@ -182,6 +182,7 @@ const TRANSLATIONS = {
     'cert.text': 'Certificados acadêmicos e de tecnologia verificados aparecerão aqui à medida que eu os concluir.',
 
     'contact.title': 'Vamos conversar',
+    'contact.social': 'Redes sociais',
     'contact.lead': 'Aberto a vagas de Junior IT Support e Helpdesk, estágios, placements e colaboração em projetos.',
     'form.demo': 'Formulário de demonstração: as mensagens são verificadas aqui, mas ainda não são enviadas. Por enquanto, escreva diretamente para o meu e-mail.',
     'form.name': 'Nome',
@@ -380,6 +381,7 @@ const TRANSLATIONS = {
     'cert.text': 'Los certificados académicos y tecnológicos verificados aparecerán aquí a medida que los obtenga.',
 
     'contact.title': 'Hablemos',
+    'contact.social': 'Redes sociales',
     'contact.lead': 'Abierto a puestos de Junior IT Support y Helpdesk, prácticas, placements y colaboración en proyectos.',
     'form.demo': 'Formulario de demostración: los mensajes se comprueban aquí, pero todavía no se envían. Por ahora, escríbeme directamente por correo electrónico.',
     'form.name': 'Nombre',
