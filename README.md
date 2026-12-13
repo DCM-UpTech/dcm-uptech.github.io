@@ -6,6 +6,7 @@ My personal portfolio website, built from scratch with **HTML5, CSS3 and JavaScr
 
 - Responsive one-page layout for mobile, tablet and desktop
 - Light and dark theme switch that remembers the visitor's choice
+- Language switcher: English, Portuguese and Spanish
 - Accessible mobile navigation menu (keyboard and screen-reader friendly)
 - Contact form with client-side validation (demonstration only)
 - Optimised WebP images and a downloadable PDF CV
@@ -21,6 +22,7 @@ About · Academic journey · Modules · Featured projects · Technical skills ·
 index.html    page content and structure
 style.css     layout, colours, light/dark themes and responsive rules
 script.js     theme switch, mobile menu, form validation and footer year
+i18n.js       Portuguese and Spanish translations and the language switcher
 cv.pdf        downloadable CV
 Media/        portrait and project images (WebP)
 ```
