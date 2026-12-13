@@ -34,6 +34,6 @@ Download or clone the repository and open `index.html` in a web browser. No buil
 ## Author
 
 **Daniel Camargo Moreira** – Computing student and aspiring IT and cybersecurity professional
-[LinkedIn](https://www.linkedin.com/in/daniel-moreira-465417a7) · [GitHub](https://github.com/DCM-UpTech)
+[LinkedIn](https://www.linkedin.com/in/daniel-camargo-moreira-465417a7) · [GitHub](https://github.com/DCM-UpTech)
 
 © Daniel Camargo Moreira. All rights reserved.
