@@ -261,13 +261,6 @@ img { max-width: 100%; }
 .contact-list { list-style: none; padding: 0; margin: 24px 0 0; }
 .contact-list li { padding: 12px 0; border-bottom: 1px solid #ffffff2e; }
 .contact-list span { display: block; font-size: 14px; color: var(--on-navy); }
-.social { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 8px 0 0; }
-.contact-list .social li { padding: 0; border: 0; }
-.social a {
-  display: inline-flex; align-items: center; min-height: 40px; padding: 0 16px;
-  border: 1px solid #ffffff4d; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600;
-}
-.social a:hover { background: var(--sand); border-color: var(--sand); color: var(--navy); }
 .note-light { font-size: 13px; color: #c9bfae; margin-top: 18px; }
 
 form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 14px; align-content: start; }
@@ -291,7 +284,14 @@ form .btn { justify-self: start; margin-top: 8px; }
 /* ---------- 13. Footer ---------- */
 .footer { background: var(--navy-deep); color: #c9bfae; font-size: 14px; padding: 28px var(--gutter); }
 .footer-inner { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.footer-inner { align-items: center; }
 .footer p { margin: 0; }
+.social { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
+.social a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px;
+  border: 1px solid #ffffff40; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600;
+}
+.social a:hover { background: var(--sand); border-color: var(--sand); color: var(--navy); }
 
 /* ---------- 14. Motion & print ---------- */
 @media (prefers-reduced-motion: reduce) {
