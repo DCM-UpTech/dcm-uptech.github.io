@@ -115,8 +115,17 @@ img { max-width: 100%; }
 }
 .menu-btn { display: none; margin-left: auto; }
 
-@media (max-width: 1100px) { .logo-name { display: none; } }
-@media (max-width: 900px) {
+/* Language switcher (EN / PT / ES) */
+.lang-switch { display: flex; flex: none; padding: 3px; gap: 2px; border: 1px solid #ffffff40; border-radius: 10px; }
+.lang-switch button {
+  min-width: 38px; min-height: 36px; padding: 0 8px; border: 0; border-radius: 7px;
+  background: transparent; color: var(--on-navy); font: 600 14px var(--font); cursor: pointer;
+}
+.lang-switch button:hover { background: #ffffff1f; color: #fff; }
+.lang-switch button[aria-pressed="true"] { background: var(--sand); color: var(--navy); }
+
+@media (max-width: 1439px) { .logo-name { display: none; } }
+@media (max-width: 1240px) {
   .menu-btn { display: block; }
   .nav-links {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
@@ -182,6 +191,7 @@ img { max-width: 100%; }
 
 /* ---------- 7. Modules ---------- */
 .group { margin-top: 36px; font-size: 20px; }
+.group-meta { margin: -4px 0 14px; color: var(--soft); font-size: 14px; }
 .mods { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .mods li { display: grid; grid-template-columns: 110px minmax(0, 1fr) auto; gap: 16px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); }
 .mods code { font: 600 15px var(--mono); color: var(--accent); }
@@ -274,7 +284,14 @@ form .btn { justify-self: start; margin-top: 8px; }
 /* ---------- 13. Footer ---------- */
 .footer { background: var(--navy-deep); color: #c9bfae; font-size: 14px; padding: 28px var(--gutter); }
 .footer-inner { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+.footer-inner { align-items: center; }
 .footer p { margin: 0; }
+.social { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
+.social a {
+  display: inline-flex; align-items: center; min-height: 36px; padding: 0 14px;
+  border: 1px solid #ffffff40; border-radius: 999px; color: #fff; text-decoration: none; font-weight: 600;
+}
+.social a:hover { background: var(--sand); border-color: var(--sand); color: var(--navy); }
 
 /* ---------- 14. Motion & print ---------- */
 @media (prefers-reduced-motion: reduce) {
@@ -329,10 +346,9 @@ form .btn { justify-self: start; margin-top: 8px; }
 .to-top svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 @media print { .to-top { display: none; } }
 
-/* ---------- 18. Project screenshots: keep the top of tall screenshots visible ---------- */
-.shot-cover img { object-position: top center; }
-/* The screenshot fills the card without making it taller than the others */
+/* ---------- 18. Project screenshots ---------- */
+/* Keep the top of tall screenshots visible, without making the card taller than the others */
 .shot-cover { position: relative; overflow: hidden; }
-.shot-cover img { position: absolute; inset: 0; }
+.shot-cover img { position: absolute; inset: 0; object-position: top center; }
 @media (max-width: 760px) { .shot-cover { aspect-ratio: 16 / 10; } }
 .shot-navy { background: var(--navy); padding: 0; }
