@@ -130,6 +130,24 @@
     I18N.onChange(updateMoreJobs);
   }
 
+  /* ---------- Transferable skills: filter cards by category ---------- */
+  const softFilter = document.querySelector('.soft-filter');
+  if (softFilter) {
+    const cards = document.querySelectorAll('#softGrid .soft-card');
+    softFilter.hidden = false;     /* without JavaScript every card simply stays visible */
+    softFilter.addEventListener('click', (e) => {
+      const btn = e.target.closest('button[data-cat]');
+      if (!btn) return;
+      const cat = btn.dataset.cat;
+      softFilter.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      cards.forEach((card) => {
+        const show = cat === 'all' || card.dataset.cat === cat;
+        card.hidden = !show;
+        card.classList.toggle('appear', show);
+      });
+    });
+  }
+
   /* ---------- 4. Back-to-top button: appears after scrolling down ---------- */
   const toTop = document.getElementById('toTop');
   function updateToTop() {

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daniel Camargo Moreira</title>
-<meta name="claude:search" content="Personal portfolio website of a computing student, in British English with Portuguese and Spanish translations. One page with a portrait hero, about, academic timeline, modules, featured projects, technical skills, professional interests, a nine-role career timeline across three countries, transferable skill cards, training, certifications and a contact form. A developer portfolio or online CV in navy, cream and sand, with a light and dark theme switch and a language switcher.">
+<meta name="claude:search" content="Personal portfolio website of a computing student, in British English with Portuguese and Spanish translations. One page with a portrait hero, about, academic timeline, modules, featured projects, technical skills, professional interests, a computing and a theology education card with expandable subjects, a nine-role career timeline across three countries, transferable skill cards filtered by category, training, certifications and a contact form. A developer portfolio or online CV in navy, cream and sand, with a light and dark theme switch and a language switcher.">
 <meta name="description" content="Daniel Camargo Moreira — BSc (Hons) Computing student at Bath Spa University (GBS Stratford, London), seeking Junior IT Support roles, with interests in cybersecurity, artificial intelligence and IT infrastructure.">
 <meta name="author" content="Daniel Camargo Moreira">
 <meta property="og:type" content="website">
@@ -71,11 +71,11 @@
   <div class="wrap about-grid">
     <div>
       <h2 id="about-title" data-i18n="about.title">About me</h2>
-      <p data-i18n="about.p1">I am a Computing student at Bath Spa University, studying at Global Banking School in Stratford, London. My academic journey began in 2025 with an Integrated Foundation Year, progressing to Level 4 in 2026.</p>
-      <p data-i18n="about.p2">Before university, I worked in Brazil, Portugal and the United Kingdom, in manufacturing, logistics, retail, hospitality, pastoral ministry, cleaning services and healthcare. Since 2020, I have worked at the Royal Hospital for Neuro-disability in London, a regulated environment where procedures, reliability and calm communication matter every day.</p>
-      <p data-i18n="about.p3">This experience has given me professional maturity and strong transferable skills: supporting people, following procedures carefully and adapting to new environments, cultures and ways of working.</p>
-      <p data-i18n="about.p4">At university, I am building practical knowledge of Python programming, relational databases and front-end web development. Alongside my studies, I have hands-on experience installing and configuring Windows, installing drivers and software, upgrading hardware (SSD, HDD, RAM and CPU) and troubleshooting PCs.</p>
-      <p data-i18n="about.p5">My goal is to start my technology career in IT Support or Helpdesk, then progress into IT infrastructure and, eventually, cybersecurity. I am also interested in artificial intelligence and automation, and I am committed to learning continuously as technology evolves.</p>
+      <p data-i18n="about.p1">I am a Computing undergraduate based in London, studying at Bath Spa University through Global Banking School in Stratford. I completed the Integrated Foundation Year in 2026 and I am now in Level 4, building towards a career in IT Support, IT infrastructure and, ultimately, cybersecurity.</p>
+      <p data-i18n="about.p2">My professional journey spans Brazil, Portugal and the United Kingdom, across manufacturing, logistics, retail, hospitality, pastoral ministry, cleaning services and healthcare. Since 2020, I have worked at the Royal Hospital for Neuro-disability in London, a regulated environment where procedures, reliability and calm communication matter every day.</p>
+      <p data-i18n="about.p3">Before this, I completed three years of full-time theological education at Monte Esperança – Instituto Bíblico das Assembleias de Deus (MEIBAD) in Portugal, and then worked as a full-time missionary pastor. These experiences strengthened my research, critical thinking, communication, teaching and leadership skills, and taught me to listen carefully and stay calm in demanding situations.</p>
+      <p data-i18n="about.p4">Today, I combine these skills with hands-on experience installing and configuring Windows, upgrading hardware (SSD, HDD, RAM and CPU) and troubleshooting PCs, and with university coursework in Python, relational databases and web development.</p>
+      <p data-i18n="about.p5">My goal is to use both my technical knowledge and my experience of working with people to solve problems and provide effective support, while continuing to learn as technology evolves.</p>
     </div>
     <dl class="facts">
       <dt data-i18n="facts.course">Course</dt><dd>BSc (Hons) Computing with Integrated Foundation Year</dd>
@@ -83,6 +83,7 @@
       <dt data-i18n="facts.stage">Current stage</dt><dd data-i18n="facts.stageValue">Level 4 (First Year)</dd>
       <dt data-i18n="facts.location">Location</dt><dd data-i18n="facts.locationValue">London, United Kingdom</dd>
       <dt data-i18n="facts.experience">Work experience</dt><dd data-i18n="facts.experienceValue">United Kingdom · Portugal · Brazil</dd>
+      <dt data-i18n="facts.prevEdu">Previous education</dt><dd data-i18n="facts.prevEduValue">Diploma in Bible and Theology (MEIBAD, Portugal)</dd>
       <dt data-i18n="facts.languages">Languages</dt><dd data-i18n="facts.languagesValue">Portuguese (native), English, Spanish</dd>
       <dt data-i18n="facts.seeking">Seeking</dt><dd data-i18n="facts.seekingValue">Junior IT Support / Helpdesk roles</dd>
     </dl>
@@ -93,8 +94,13 @@
 <section class="band alt" id="education" aria-labelledby="edu-title">
   <div class="wrap">
     <h2 id="edu-title" data-i18n="edu.title">Academic journey</h2>
-    <p class="lead" data-i18n="edu.lead">BSc (Hons) Computing with Integrated Foundation Year — Bath Spa University, delivered at GBS Stratford.</p>
-    <ol class="timeline">
+    <p class="lead" data-i18n="edu.lead">Two programmes, two countries: my current Computing degree in London and my completed theological education in Portugal.</p>
+
+    <article class="edu-card" aria-labelledby="comp-title">
+      <p class="edu-kicker"><span class="badge b-now" data-i18n="theo.current">Current education</span></p>
+      <h3 id="comp-title" data-i18n="theo.compTitle">BSc (Hons) Computing with Integrated Foundation Year</h3>
+      <p class="edu-meta" data-i18n="theo.compMeta">Bath Spa University · delivered through Global Banking School (GBS), Stratford, London, United Kingdom · 2025 – expected 2029</p>
+      <ol class="timeline">
       <li class="done">
         <span class="badge b-done" data-i18n="badge.completed">Completed</span>
         <h3 data-i18n="edu.l3">Foundation Year — Level 3</h3>
@@ -122,8 +128,40 @@
         <h3 data-i18n="edu.grad">BSc (Hons) Computing graduation</h3>
         <p class="when" data-i18n="edu.gradWhen">2029 · Expected</p>
       </li>
-    </ol>
-    <p class="note" data-i18n="edu.note">Future dates are estimates and subject to the official GBS academic calendar.</p>
+      </ol>
+      <p class="note" data-i18n="edu.note">Future dates are estimates and subject to the official GBS academic calendar.</p>
+    </article>
+
+    <article class="edu-card edu-theo" aria-labelledby="theo-title">
+      <p class="edu-kicker"><span class="badge b-done" data-i18n="theo.completed">Completed education</span></p>
+      <h3 id="theo-title" data-i18n="theo.title">Diploma in Bible and Theology</h3>
+      <p class="edu-meta" data-i18n="theo.inst">Monte Esperança – Instituto Bíblico das Assembleias de Deus (MEIBAD) · Fanhões, Loures, Portugal</p>
+      <p data-i18n="theo.desc">A three-year, full-time programme in Bible and Theology. Subjects such as Academic Research Methodology, Hermeneutics, Apologetics, Psychology, Pedagogy, Homiletics and Pastoral Ministries developed my research, critical thinking, public speaking, teaching and interpersonal skills.</p>
+      <dl class="edu-facts">
+        <div><dt data-i18n="theo.dates">Dates</dt><dd data-i18n="theo.datesValue">6 September 2010 – 29 June 2013</dd></div>
+        <div><dt data-i18n="theo.mode">Study mode</dt><dd data-i18n="theo.modeValue">Full-time education · 3 academic years</dd></div>
+        <div><dt data-i18n="theo.credits">Credits</dt><dd data-i18n="theo.creditsValue">156 academic credits · 3,900 hours of study (25 hours per credit)</dd></div>
+        <div><dt data-i18n="theo.grade">Final grade</dt><dd data-i18n="theo.gradeValue">16.59 out of 20 (Portuguese grading scale)</dd></div>
+      </dl>
+      <details class="subjects">
+        <summary data-i18n="theo.subjects">View academic subjects</summary>
+        <div class="subjects-body">
+          <p class="note" data-i18n="theo.subjectsNote">Highlighted subjects are the most relevant to the transferable skills on this page. Christian Service was taken in every semester.</p>
+          <div class="year">
+            <h4 data-i18n="theo.y1">First year · 2010/2011 · 52 credits</h4>
+            <div class="sems"><div class="sem"><h5 data-i18n="theo.s1">First semester</h5><ul><li class="hl" data-i18n="subj.herm">Hermeneutics</li><li data-i18n="subj.ots">Old Testament Survey</li><li data-i18n="subj.intro">Introduction to Theology</li><li data-i18n="subj.found">Foundations of Christian Life</li><li class="hl" data-i18n="subj.research">Academic Research Methodology</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div><div class="sem"><h5 data-i18n="theo.s2">Second semester</h5><ul><li data-i18n="subj.nts">New Testament Survey</li><li data-i18n="subj.synoptic">Synoptic Gospels</li><li data-i18n="subj.biblio">Bibliology and Theology Proper</li><li data-i18n="subj.ethics">Christian Ethics</li><li class="hl" data-i18n="subj.hist1">Church History I</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div></div>
+          </div>
+          <div class="year">
+            <h4 data-i18n="theo.y2">Second year · 2011/2012 · 52 credits</h4>
+            <div class="sems"><div class="sem"><h5 data-i18n="theo.s1">First semester</h5><ul><li data-i18n="subj.acts">Book of Acts</li><li data-i18n="subj.anthro">Anthropology, Angelology and Hamartiology</li><li class="hl" data-i18n="subj.homil">Homiletics</li><li class="hl" data-i18n="subj.psych">Psychology</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div><div class="sem"><h5 data-i18n="theo.s2">Second semester</h5><ul><li data-i18n="subj.histbooks">Historical Books</li><li data-i18n="subj.pneuma">Pneumatology</li><li class="hl" data-i18n="subj.missions">Missions</li><li class="hl" data-i18n="subj.hist2">Church History II</li><li class="hl" data-i18n="subj.pedag">Pedagogy</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div></div>
+          </div>
+          <div class="year">
+            <h4 data-i18n="theo.y3">Third year · 2012/2013 · 52 credits</h4>
+            <div class="sems"><div class="sem"><h5 data-i18n="theo.s1">First semester</h5><ul><li data-i18n="subj.cor">Corinthians</li><li data-i18n="subj.john">Gospel of John</li><li data-i18n="subj.proph">Prophetic Books</li><li data-i18n="subj.eccl">Ecclesiology and Eschatology</li><li class="hl" data-i18n="subj.pastoral">Pastoral Ministries</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div><div class="sem"><h5 data-i18n="theo.s2">Second semester</h5><ul><li data-i18n="subj.prison">Prison Epistles</li><li data-i18n="subj.romgal">Romans and Galatians</li><li data-i18n="subj.pastep">Pastoral Epistles</li><li data-i18n="subj.christ">Christology and Soteriology</li><li class="hl" data-i18n="subj.apol">Apologetics</li><li data-i18n="subj.family">Christian Family</li><li class="hl" data-i18n="subj.service">Christian Service</li></ul></div></div>
+          </div>
+        </div>
+      </details>
+    </article>
   </div>
 </section>
 
@@ -311,10 +349,11 @@
               <ul class="resp">
                 <li data-i18n="exp.j3b1">Worked full-time as a missionary pastor.</li>
                 <li data-i18n="exp.j3b2">Provided pastoral support to the local congregation and community.</li>
+                <li data-i18n="exp.j3b3">Applied the knowledge gained during my theological education.</li>
               </ul>
             </details>
             <p class="tags-label" data-i18n="exp.skills">Skills developed</p>
-            <ul class="tags"><li data-i18n="tag.leadership">Leadership</li><li data-i18n="tag.communication">Communication</li><li data-i18n="tag.listening">Active listening</li><li data-i18n="tag.empathy">Empathy</li></ul>
+            <ul class="tags"><li data-i18n="tag.leadership">Leadership</li><li data-i18n="tag.speaking">Public speaking</li><li data-i18n="tag.listening">Active listening</li><li data-i18n="tag.empathy">Empathy</li><li data-i18n="tag.interpersonal">Interpersonal communication</li><li data-i18n="tag.teaching">Teaching</li><li data-i18n="tag.crossCultural">Cross-cultural communication</li><li data-i18n="tag.ethics">Ethical awareness</li></ul>
           </li>
           <li class="job">
             <p class="when" data-i18n="exp.j4When">June 2013 – October 2013</p>
@@ -361,6 +400,7 @@
                 <li data-i18n="exp.j6b1">Worked in the manufacture of cardboard boxes and packaging.</li>
                 <li data-i18n="exp.j6b2">Assisted machine operators.</li>
                 <li data-i18n="exp.j6b3">Supported industrial printing processes for cardboard packaging.</li>
+                <li data-i18n="exp.j6b4">Took part in industrial production activities.</li>
               </ul>
             </details>
             <p class="tags-label" data-i18n="exp.skills">Skills developed</p>
@@ -432,79 +472,104 @@
 <section class="band" id="transferable" aria-labelledby="soft-title">
   <div class="wrap">
     <h2 id="soft-title" data-i18n="soft.title">Transferable skills</h2>
-    <p class="lead" data-i18n="soft.lead">My previous roles were not in IT, but they built skills that matter in IT Support and Helpdesk work. Each card shows where the skill comes from and why it is relevant.</p>
-    <ul class="soft-grid">
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg>
-        <h3 data-i18n="soft.s1">Customer service and communication</h3>
+    <p class="lead" data-i18n="soft.lead">My previous roles and studies were not in IT, but they built skills that matter in IT Support and Helpdesk work. Each card shows where a skill comes from and why it is relevant to technology.</p>
+    <div class="soft-filter" role="group" aria-label="Filter skills by category" data-i18n-attr="aria-label:soft.filter" hidden><button type="button" data-cat="all" aria-pressed="true" data-i18n="skcat.all">All</button><button type="button" data-cat="people" aria-pressed="false" data-i18n="skcat.people">Communication and people</button><button type="button" data-cat="lead" aria-pressed="false" data-i18n="skcat.lead">Leadership and collaboration</button><button type="button" data-cat="think" aria-pressed="false" data-i18n="skcat.think">Critical thinking and problem-solving</button><button type="button" data-cat="org" aria-pressed="false" data-i18n="skcat.org">Organisation and adaptability</button><button type="button" data-cat="ethics" aria-pressed="false" data-i18n="skcat.ethics">Ethics and professional responsibility</button><button type="button" data-cat="learn" aria-pressed="false" data-i18n="skcat.learn">Continuous learning</button></div>
+    <ul class="soft-grid" id="softGrid">
+      <li class="soft-card" data-cat="people">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></svg><span class="soft-cat" data-i18n="skcat.people">Communication and people</span></div>
+        <h3 data-i18n="soft.s1">Communication and teaching</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s1Where">Serving guests at Cascade Resort, responding to hospital staff and providing pastoral support taught me to stay polite, listen and explain things clearly — in English, Portuguese and Spanish.</p>
+        <p data-i18n="soft.s1Where">Homiletics and Pedagogy at MEIBAD, followed by full-time pastoral ministry, taught me to explain complex ideas in accessible language. I communicate in English, Portuguese and Spanish.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s1Why">Helps me support end users, keep them informed and explain technical issues in plain language.</p>
+        <p data-i18n="soft.s1Why">Helps me explain technical issues to non-technical users, write clear guidance and support users as they learn new tools.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.4 2.4"/></svg>
+      <li class="soft-card" data-cat="people">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9a5 5 0 0 1 10 0c0 3-3 4-3 7a3 3 0 0 1-5.5 1.6"/><path d="M10 9.5a2 2 0 0 1 4 0c0 1.2-1 1.6-1.4 2.4"/></svg><span class="soft-cat" data-i18n="skcat.people">Communication and people</span></div>
         <h3 data-i18n="soft.s2">Active listening and empathy</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s2Where">As a full-time missionary pastor, and now in a hospital for people with neurological conditions, I have learnt to listen carefully and respond with patience and respect.</p>
+        <p data-i18n="soft.s2Where">Pastoral support, my Psychology studies and six years in a patient-focused hospital have taught me to listen patiently, understand individual needs and respond with respect.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s2Why">Helps me understand the real problem behind a support request, especially when users are stressed or frustrated.</p>
+        <p data-i18n="soft.s2Why">Helps me gather accurate information before troubleshooting and support users who are frustrated by a technical problem.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>
-        <h3 data-i18n="soft.s3">Leadership and accountability</h3>
+      <li class="soft-card" data-cat="people">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17h16"/><path d="M6 17a6 6 0 0 1 12 0"/><path d="M12 8V6M10.5 6h3"/><path d="M3 20h18"/></svg><span class="soft-cat" data-i18n="skcat.people">Communication and people</span></div>
+        <h3 data-i18n="soft.s3">Customer service</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s3Where">Working full-time as a missionary pastor meant taking responsibility for supporting a congregation and its community. As a mobile cleaner, I worked independently across several buildings and owned the standard of my work.</p>
+        <p data-i18n="soft.s3Where">Serving guests at Cascade Resort, working on the supermarket floor at E.Leclerc and responding to hospital staff requests every day.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s3Why">Supports taking ownership of a request from first contact to resolution, and knowing when to escalate.</p>
+        <p data-i18n="soft.s3Why">The foundation of service desk work: being polite, responsive and focused on a positive experience for every user.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c3 .3 5.5 2.6 5.5 5.8"/></svg>
-        <h3 data-i18n="soft.s4">Teamwork and collaboration</h3>
+      <li class="soft-card" data-cat="lead">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg><span class="soft-cat" data-i18n="skcat.lead">Leadership and collaboration</span></div>
+        <h3 data-i18n="soft.s4">Leadership and responsibility</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s4Where">I work alongside ward teams in a hospital, I have assisted machine operators in production, and I collaborated with classmates on the Crownfield Eye Hospital database group project.</p>
+        <p data-i18n="soft.s4Where">After three years of full-time theological training, I worked full-time as a missionary pastor, taking responsibility for supporting a congregation and its community.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s4Why">IT support depends on sharing information, handing over tasks clearly and working closely with colleagues.</p>
+        <p data-i18n="soft.s4Why">Supports taking initiative, owning a request from first contact to resolution and knowing when to escalate.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
-        <h3 data-i18n="soft.s5">Procedures, compliance and safety</h3>
+      <li class="soft-card" data-cat="lead">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2c3 .3 5.5 2.6 5.5 5.8"/></svg><span class="soft-cat" data-i18n="skcat.lead">Leadership and collaboration</span></div>
+        <h3 data-i18n="soft.s5">Teamwork and collaboration</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s5Where">Healthcare, food production and industrial roles required strict hygiene, food-handling and safety procedures, including operating a forklift in a warehouse.</p>
+        <p data-i18n="soft.s5Where">I work alongside ward teams in a hospital, I have assisted machine operators in production, and I collaborated with classmates on the Crownfield Eye Hospital database group project.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s5Why">A good foundation for following IT security policies, data-protection rules and documented processes.</p>
+        <p data-i18n="soft.s5Why">IT support depends on sharing knowledge, handing over tasks clearly and working towards common goals with colleagues.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg>
-        <h3 data-i18n="soft.s6">Attention to detail</h3>
+      <li class="soft-card" data-cat="think">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5.5 5.5"/></svg><span class="soft-cat" data-i18n="skcat.think">Critical thinking and problem-solving</span></div>
+        <h3 data-i18n="soft.s6">Critical thinking and research</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s6Where">Supporting printing processes in packaging manufacture, preparing goods for despatch and keeping cleaning standards consistent across different buildings all depended on getting the details right.</p>
+        <p data-i18n="soft.s6Where">Hermeneutics, Apologetics and Academic Research Methodology taught me to examine information carefully, compare interpretations, evaluate sources and support conclusions with evidence.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s6Why">Useful when following technical instructions, checking configurations and spotting errors before they become problems.</p>
+        <p data-i18n="soft.s6Why">I now apply the same approach to reading technical documentation, comparing possible solutions and questioning assumptions.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
-        <h3 data-i18n="soft.s7">Time management and prioritisation</h3>
+      <li class="soft-card" data-cat="think">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5"/><path d="M14.5 6.5a4 4 0 0 1 5-3l-2.5 2.5.5 2 2 .5 2.5-2.5a4 4 0 0 1-3 5"/></svg><span class="soft-cat" data-i18n="skcat.think">Critical thinking and problem-solving</span></div>
+        <h3 data-i18n="soft.s7">Problem-solving and technical aptitude</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s7Where">At the hospital, I manage multiple responsibilities across cleaning, catering and laundry. As a mobile cleaner, I worked independently to structured schedules across different sites. I now combine work with university study.</p>
+        <p data-i18n="soft.s7Where">I install and configure Windows, upgrade hardware (SSD, HDD, RAM and CPU) and troubleshoot PCs, and I debug code in my Python exercises and database project.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s7Why">Helps me prioritise support requests, meet deadlines and work independently when needed.</p>
+        <p data-i18n="soft.s7Why">Gives me a methodical approach to troubleshooting: investigate the problem, test a solution and check that it works.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></svg>
-        <h3 data-i18n="soft.s8">Adaptability and multicultural awareness</h3>
+      <li class="soft-card" data-cat="org">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span class="soft-cat" data-i18n="skcat.org">Organisation and adaptability</span></div>
+        <h3 data-i18n="soft.s8">Time management and prioritisation</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s8Where">I have worked in Brazil, Portugal and the United Kingdom, across seven different sectors, adapting to new languages, cultures, workplaces and processes.</p>
+        <p data-i18n="soft.s8Where">Three years of full-time study, competing responsibilities across cleaning, catering and laundry at the hospital, structured schedules across different sites, and now combining work with university.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s8Why">Technology changes quickly. I am used to learning new systems and working with people from different backgrounds.</p>
+        <p data-i18n="soft.s8Why">Helps me prioritise incidents, manage several support requests at once and meet deadlines.</p>
       </li>
-      <li class="soft-card">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5"/><path d="M14.5 6.5a4 4 0 0 1 5-3l-2.5 2.5.5 2 2 .5 2.5-2.5a4 4 0 0 1-3 5"/></svg>
-        <h3 data-i18n="soft.s9">Problem-solving and continuous learning</h3>
+      <li class="soft-card" data-cat="org">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.6 5.2 3.6 8.5s-1.2 6.1-3.6 8.5c-2.4-2.4-3.6-5.2-3.6-8.5S9.6 5.9 12 3.5z"/></svg><span class="soft-cat" data-i18n="skcat.org">Organisation and adaptability</span></div>
+        <h3 data-i18n="soft.s9">Adaptability and cross-cultural communication</h3>
         <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
-        <p data-i18n="soft.s9Where">I install and configure Windows, upgrade hardware and troubleshoot PCs, and I debug code in my Python exercises. Returning to university in 2025 reflects my commitment to keep learning.</p>
+        <p data-i18n="soft.s9Where">I have lived, studied and worked in Brazil, Portugal and the United Kingdom, moving between manufacturing, logistics, hospitality, ministry, healthcare and now Computing.</p>
         <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
-        <p data-i18n="soft.s9Why">Gives me a methodical approach: investigate the problem, test a solution and check that it works.</p>
+        <p data-i18n="soft.s9Why">Technology changes quickly. I am used to learning unfamiliar systems and working with people from different backgrounds.</p>
+      </li>
+      <li class="soft-card" data-cat="ethics">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></svg><span class="soft-cat" data-i18n="skcat.ethics">Ethics and professional responsibility</span></div>
+        <h3 data-i18n="soft.s10">Ethical awareness and discretion</h3>
+        <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
+        <p data-i18n="soft.s10Where">Christian Ethics, pastoral ministry, my Academic Integrity module and work in healthcare have reinforced the importance of integrity, discretion and professional conduct in sensitive environments.</p>
+        <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
+        <p data-i18n="soft.s10Why">Directly relevant to privacy, responsible handling of information and the trust that IT and security roles depend on.</p>
+      </li>
+      <li class="soft-card" data-cat="ethics">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><span class="soft-cat" data-i18n="skcat.ethics">Ethics and professional responsibility</span></div>
+        <h3 data-i18n="soft.s11">Procedures, compliance and attention to detail</h3>
+        <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
+        <p data-i18n="soft.s11Where">Hospital hygiene and safety standards, food handling (including a SENAI course), forklift operation and industrial printing processes all required following procedures precisely.</p>
+        <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
+        <p data-i18n="soft.s11Why">A strong foundation for following IT security policies and documented processes, checking configurations and spotting errors.</p>
+      </li>
+      <li class="soft-card" data-cat="learn">
+        <div class="soft-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5"/><path d="M8 7.5h8"/></svg><span class="soft-cat" data-i18n="skcat.learn">Continuous learning</span></div>
+        <h3 data-i18n="soft.s12">Continuous learning</h3>
+        <p class="soft-label" data-i18n="soft.where">Where I developed it</p>
+        <p data-i18n="soft.s12Where">I completed a three-year diploma in Bible and Theology, then returned to university in 2025 to study Computing while developing practical technology skills alongside work.</p>
+        <p class="soft-label" data-i18n="soft.why">Why it matters in IT</p>
+        <p data-i18n="soft.s12Why">Shows I can learn new disciplines quickly and keep up with technology as it develops.</p>
       </li>
     </ul>
   </div>

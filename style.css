@@ -392,6 +392,68 @@ form .btn { justify-self: start; margin-top: 8px; }
 .soft-card p:last-child { margin-bottom: 0; }
 .soft-label { color: var(--accent); font-weight: 600; font-size: 13px !important; margin-bottom: 4px !important; }
 
+/* ---------- 15d. Transferable skills: category filter and card header ---------- */
+.soft-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; }
+.soft-filter[hidden] { display: none; }
+.soft-filter button {
+  min-height: 40px; padding: 0 16px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--card); color: var(--ink);
+  font: 600 14px var(--font); transition: background .2s, border-color .2s, color .2s;
+}
+.soft-filter button:hover { border-color: var(--gold); }
+@media (max-width: 600px) {
+  .soft-filter { flex-wrap: nowrap; overflow-x: auto; margin-inline: calc(-1 * var(--gutter)); padding: 2px var(--gutter) 6px; scrollbar-width: none; }
+  .soft-filter button { flex: none; }
+}
+.soft-filter button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+:root[data-theme="dark"] .soft-filter button[aria-pressed="true"] { background: var(--sand); border-color: var(--sand); color: var(--navy); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .soft-filter button[aria-pressed="true"] { background: var(--sand); border-color: var(--sand); color: var(--navy); } }
+.soft-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.soft-top svg { margin-bottom: 0 !important; }
+.soft-cat { font-size: 12px; font-weight: 600; color: var(--soft); text-align: right; line-height: 1.3; }
+.soft-card[hidden] { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .soft-card.appear { animation: softIn .25s ease-out; }
+  @keyframes softIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+}
+
+/* ---------- 15e. Academic journey: education cards ---------- */
+.edu-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: clamp(20px, 3vw, 32px); margin-top: 24px; }
+.edu-kicker { margin: 0 0 10px; }
+.edu-card > h3 { font-size: clamp(21px, 2.4vw, 26px); margin-bottom: 4px; }
+.edu-meta { color: var(--soft); font-size: 15px; margin: 0 0 6px; }
+.edu-card .timeline { margin-top: 24px; }
+.edu-card .timeline li::before { background: var(--card); }
+.edu-card .timeline li.done::before { background: var(--gold); }
+.edu-card .timeline li.now::before { background: var(--accent); }
+.edu-card .note { margin-bottom: 0; }
+.edu-theo > p:not(.edu-meta):not(.edu-kicker) { margin: 14px 0 0; }
+.edu-facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); gap: 12px; margin: 20px 0 0; }
+.edu-facts div { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.edu-facts dt { color: var(--soft); font-size: 13px; font-weight: 600; }
+.edu-facts dd { margin: 2px 0 0; font-weight: 600; font-size: 15px; }
+
+.subjects { margin-top: 18px; border-top: 1px solid var(--line); }
+.subjects summary {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; cursor: pointer; list-style: none;
+  font-weight: 600; color: var(--accent);
+}
+.subjects summary::-webkit-details-marker { display: none; }
+.subjects summary::after {
+  content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor;
+  transform: rotate(45deg) translateY(-2px); transition: transform .2s;
+}
+.subjects[open] summary::after { transform: rotate(-135deg) translate(-2px, -1px); }
+.subjects-body .note { margin: 0 0 16px; }
+.year + .year { margin-top: 18px; }
+.year h4 { font-size: 16px; margin: 0 0 10px; }
+.sems { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 24px; }
+.sem h5 { margin: 0 0 6px; font-size: 13px; color: var(--soft); font-weight: 600; }
+.sem ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sem li { font-size: 14px; padding: 4px 10px; border-radius: 8px; background: var(--bg); border: 1px solid var(--line); }
+.sem li.hl { background: var(--sand); border-color: var(--sand); color: var(--navy); font-weight: 600; }
+@media (max-width: 700px) { .sems { grid-template-columns: minmax(0, 1fr); } }
+
 /* ---------- 15c. Training and certifications ---------- */
 .cert-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 48px); margin-top: 24px; }
 .h3-sub { font-size: 20px; }
@@ -403,7 +465,8 @@ form .btn { justify-self: start; margin-top: 8px; }
 @media (max-width: 760px) { .cert-grid { grid-template-columns: minmax(0, 1fr); } }
 
 @media print {
-  .earlier[hidden] { display: block !important; }
+  .earlier[hidden], .soft-card[hidden] { display: block !important; }
+  .soft-filter { display: none !important; }
   .more-btn, .job summary::after { display: none; }
   .soft-card, .glance, .course { break-inside: avoid; }
 }
