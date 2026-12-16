@@ -105,6 +105,31 @@
     rules.forEach((r) => document.getElementById(r.input).removeAttribute('aria-invalid'));
   });
 
+  /* ---------- Earlier experience: show the most recent roles, hide the rest until asked ---------- */
+  const moreJobs = document.getElementById('moreJobs');
+  const earlierJobs = document.getElementById('earlierJobs');
+  function updateMoreJobs() {
+    const open = !earlierJobs.hidden;
+    moreJobs.setAttribute('aria-expanded', String(open));
+    moreJobs.textContent = I18N.t(open ? 'js.expLess' : 'js.expMore');
+  }
+  if (moreJobs && earlierJobs) {
+    earlierJobs.hidden = true;     /* visible without JavaScript; collapsed when it runs */
+    moreJobs.hidden = false;
+    updateMoreJobs();
+    moreJobs.addEventListener('click', () => {
+      earlierJobs.hidden = !earlierJobs.hidden;
+      updateMoreJobs();
+      if (earlierJobs.hidden) {
+        moreJobs.scrollIntoView({ block: 'nearest' });
+      } else {
+        const first = earlierJobs.querySelector('summary');
+        if (first) first.focus();
+      }
+    });
+    I18N.onChange(updateMoreJobs);
+  }
+
   /* ---------- 4. Back-to-top button: appears after scrolling down ---------- */
   const toTop = document.getElementById('toTop');
   function updateToTop() {
