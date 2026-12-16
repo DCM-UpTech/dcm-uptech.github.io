@@ -331,4 +331,8 @@ form .btn { justify-self: start; margin-top: 8px; }
 
 /* ---------- 18. Project screenshots: keep the top of tall screenshots visible ---------- */
 .shot-cover img { object-position: top center; }
+/* The screenshot fills the card without making it taller than the others */
+.shot-cover { position: relative; overflow: hidden; }
+.shot-cover img { position: absolute; inset: 0; }
+@media (max-width: 760px) { .shot-cover { aspect-ratio: 16 / 10; } }
 .shot-navy { background: var(--navy); padding: 0; }
