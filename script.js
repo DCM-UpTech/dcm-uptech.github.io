@@ -2,9 +2,8 @@
    1. Light / dark theme switch
    2. Mobile menu
    3. Contact form validation (demonstration only)
-   4. Footer year
-   Text shown by these scripts comes from I18N.t() in i18n.js,
-   so it follows the language chosen in the menu. */
+   4. Back-to-top button
+   5. Footer year */
 {
   const root = document.documentElement;
 
@@ -20,8 +19,8 @@
   }
   function updateThemeButton() {
     const next = currentTheme() === 'dark' ? 'light' : 'dark';
-    themeBtn.textContent = I18N.t(next === 'dark' ? 'js.dark' : 'js.light');
-    themeBtn.setAttribute('aria-label', I18N.t(next === 'dark' ? 'js.toDark' : 'js.toLight'));
+    themeBtn.textContent = next === 'dark' ? 'Dark' : 'Light';
+    themeBtn.setAttribute('aria-label', 'Switch to ' + next + ' theme');
   }
 
   const stored = savedTheme();
@@ -39,19 +38,20 @@
   const menuBtn = document.getElementById('menuBtn');
   const navLinks = document.getElementById('navLinks');
 
-  function updateMenuButton() {
-    menuBtn.textContent = I18N.t(navLinks.classList.contains('open') ? 'js.close' : 'js.menu');
-  }
   function setMenu(open) {
     navLinks.classList.toggle('open', open);
     menuBtn.setAttribute('aria-expanded', String(open));
-    updateMenuButton();
+    menuBtn.textContent = open ? 'Close' : 'Menu';
   }
-  updateMenuButton();
   menuBtn.addEventListener('click', () => setMenu(!navLinks.classList.contains('open')));
   navLinks.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape' && navLinks.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+  });
+
+  /* Disabled CV button: explain instead of navigating */
+  document.querySelectorAll('[aria-disabled="true"]').forEach((el) => {
+    el.addEventListener('click', (e) => e.preventDefault());
   });
 
   /* ---------- 3. Contact form ---------- */
@@ -60,32 +60,23 @@
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
   const rules = [
-    { input: 'fName',  error: 'eName',  check: (v) => v.length >= 2 ? '' : 'js.errName' },
-    { input: 'fEmail', error: 'eEmail', check: (v) => !v ? 'js.errEmailEmpty'
-                                                     : emailPattern.test(v) ? '' : 'js.errEmail' },
-    { input: 'fMsg',   error: 'eMsg',   check: (v) => v.length >= 10 ? '' : 'js.errMsg' }
+    { input: 'fName',  error: 'eName',  check: (v) => v.length >= 2 ? '' : 'Please enter your name.' },
+    { input: 'fEmail', error: 'eEmail', check: (v) => !v ? 'Please enter your email address.'
+                                                     : emailPattern.test(v) ? '' : 'Please enter a valid email address.' },
+    { input: 'fMsg',   error: 'eMsg',   check: (v) => v.length >= 10 ? '' : 'Please write a message of at least 10 characters.' }
   ];
 
   function validate(rule) {
     const input = document.getElementById(rule.input);
-    const errorKey = rule.check(input.value.trim());
-    const errorEl = document.getElementById(rule.error);
-    errorEl.dataset.key = errorKey;               /* remembered so it can be re-translated */
-    errorEl.textContent = errorKey ? I18N.t(errorKey) : '';
-    input.setAttribute('aria-invalid', errorKey ? 'true' : 'false');
-    return !errorKey;
+    const message = rule.check(input.value.trim());
+    document.getElementById(rule.error).textContent = message;
+    input.setAttribute('aria-invalid', message ? 'true' : 'false');
+    return !message;
   }
 
   rules.forEach((rule) => {
     document.getElementById(rule.input).addEventListener('blur', () => validate(rule));
   });
-
-  let lastStatus = null;   /* { key, values } of the message currently shown */
-  function showStatus(kind, key, values) {
-    lastStatus = { key, values };
-    status.className = 'status full ' + kind;
-    status.textContent = I18N.t(key, values);
-  }
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -93,28 +84,27 @@
     const firstInvalid = rules.find((r, i) => !results[i]);
 
     if (firstInvalid) {
-      showStatus('bad', 'js.fix');
+      status.className = 'status full bad';
+      status.textContent = 'Please correct the highlighted fields.';
       document.getElementById(firstInvalid.input).focus();
       return;
     }
 
     const name = document.getElementById('fName').value.trim();
-    showStatus('ok', 'js.thanks', { name });
+    status.className = 'status full ok';
+    status.textContent = 'Thank you, ' + name + '. Your message passed all checks, but this is a demonstration form and it has not been sent. Please contact me by email.';
     form.reset();
     rules.forEach((r) => document.getElementById(r.input).removeAttribute('aria-invalid'));
   });
 
-  /* ---------- 4. Footer year ---------- */
-  document.getElementById('year').textContent = new Date().getFullYear();
+  /* ---------- 4. Back-to-top button: appears after scrolling down ---------- */
+  const toTop = document.getElementById('toTop');
+  function updateToTop() {
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }
+  window.addEventListener('scroll', updateToTop, { passive: true });
+  updateToTop();
 
-  /* ---------- Re-translate script text when the language changes ---------- */
-  I18N.onChange(() => {
-    updateThemeButton();
-    updateMenuButton();
-    rules.forEach((r) => {
-      const el = document.getElementById(r.error);
-      el.textContent = el.dataset.key ? I18N.t(el.dataset.key) : '';
-    });
-    if (lastStatus) status.textContent = I18N.t(lastStatus.key, lastStatus.values);
-  });
+  /* ---------- 5. Footer year ---------- */
+  document.getElementById('year').textContent = new Date().getFullYear();
 }
