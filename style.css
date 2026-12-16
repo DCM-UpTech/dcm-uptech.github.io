@@ -331,3 +331,4 @@ form .btn { justify-self: start; margin-top: 8px; }
 
 /* ---------- 18. Project screenshots: keep the top of tall screenshots visible ---------- */
 .shot-cover img { object-position: top center; }
+.shot-navy { background: var(--navy); padding: 0; }
